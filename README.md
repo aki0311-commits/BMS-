@@ -5,14 +5,22 @@ beatoraja向けに、譜面の所持判定・自動ダウンロード・適切�
 
 「元曲はあるけれど差分がない」「差分だけ取得できて元曲がない」といった状態を確認し、不足するデータの取得・補完・整理を進められます。
 
-> **最新版：v3.4.1（2026-11-28）**  
-> **[v3.4.1をダウンロード（Windows用ZIP）](https://github.com/aki0311-commits/BMS-/releases/download/v1.0.0/BeatorajaMissingChartFetcher-v3.4.1.zip)**  
-> [SHA-256確認用ファイル](https://github.com/aki0311-commits/BMS-/releases/download/v1.0.0/SHA256SUMS-v3.4.1.txt)  
+> **最新版：v3.5.0（2026-12-13）**  
+> **[v3.5.0をダウンロード（Windows用ZIP）](https://github.com/aki0311-commits/BMS-/releases/download/v1.0.0/BeatorajaMissingChartFetcher-v3.5.0.zip)**  
+> [SHA-256確認用ファイル](https://github.com/aki0311-commits/BMS-/releases/download/v1.0.0/SHA256SUMS-v3.5.0.txt)  
 > [リリース詳細・過去の配布ファイル](https://github.com/aki0311-commits/BMS-/releases/tag/v1.0.0)
 >
-> ReleasesのAssetsから、**BeatorajaMissingChartFetcher-v3.4.1.zip**を選んでください。リリースタグが `v1.0.0` の場合も、配布ファイル名のバージョンを確認してください。`Source code (zip)` は実行用の配布物ではありません。
+> ReleasesのAssetsから、**BeatorajaMissingChartFetcher-v3.5.0.zip**を選んでください。リリースタグが `v1.0.0` の場合も、配布ファイル名のバージョンを確認してください。`Source code (zip)` は実行用の配布物ではありません。
 
-[v3.4.1の変更点](#v341-の変更点) · [主な機能](#主な機能) · [初めての導入](#初めての導入) · [更新方法](#更新方法) · [手動導入と整理](#手動導入と整理) · [更新履歴](#バージョン別の主な更新内容) · [既知の問題](#既知の問題注意事項)
+[v3.5.0の変更点](#v350-の変更点) · [主な機能](#主な機能) · [初めての導入](#初めての導入) · [更新方法](#更新方法) · [手動導入と整理](#手動導入と整理) · [更新履歴](#バージョン別の主な更新内容) · [既知の問題](#既知の問題注意事項)
+
+## v3.5.0 の変更点
+
+- アプリ内で更新を確認し、次回以降の更新ができます。
+- 楽曲取得、配置修復、重複統合を改善しました。
+- 画面と進捗表示を見やすくしました。
+
+v3.4.1以前をご利用の場合は、アプリを終了してZIPの中身を同じ場所へ上書きしてください。設定や索引は引き継がれます。
 
 ## v3.4.1 の変更点
 
